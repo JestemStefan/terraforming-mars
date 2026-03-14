@@ -862,13 +862,13 @@
     "Pathfinders": "パスファインダー",
     "Alt. Venus Board": "改変金星ボード",
     "utopia planitia": "ユートピア",
-    "vastitas borealis novus": "ボレアリス(新)",
+    "vastitas borealis nova": "ボレアリス(新)",
     "arabia terra": "アラビア",
     "amazonis p.": "アマゾニス",
     "vastitas borealis": "ボレアリス",
     "t. cimmeria":"キンメリア",
     "terra cimmeria": "キンメリア",
-    "terra cimmeria novus": "キンメリア(新)",
+    "terra cimmeria nova": "キンメリア(新)",
     "Escape Velocity": "脱出速度",
     "After": "持ち時間",
     "min": "分",
@@ -965,7 +965,6 @@
     "Ocean Sanctuary": "海洋生物保護区",
     "Oxygen Level": "酸素濃度",
     "Spectator link": "",
-    "Warning: This server automatically purges unfinished games. Try to complete this game by ${0}.": "",
     "Warning: This game will be purged in approximately ${0} hours.": "",
 
     "How to pay?": "払い方を選択",
@@ -1085,5 +1084,6 @@
     "Increase titanium production 1 step": "チタン産出+1",
     "Increase plants production 1 step": "植物産出+1",
     "Increase energy production 1 step": "電力産出+1",
-    "Increase heat production 1 step": "温熱産出+1"
+    "Increase heat production 1 step": "温熱産出+1",
+    "Reorder Cards": "カードを並べ替える"
 }

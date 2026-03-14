@@ -31,12 +31,13 @@ describe('ApiCreateGame', () => {
       BoardName.HELLAS,
       BoardName.ELYSIUM,
       BoardName.UTOPIA_PLANITIA,
-      BoardName.VASTITAS_BOREALIS_NOVUS,
-      BoardName.TERRA_CIMMERIA_NOVUS,
+      BoardName.VASTITAS_BOREALIS_NOVA,
+      BoardName.TERRA_CIMMERIA_NOVA,
       BoardName.ARABIA_TERRA,
       BoardName.VASTITAS_BOREALIS,
       BoardName.AMAZONIS,
       BoardName.TERRA_CIMMERIA,
+      BoardName.HOLLANDIA,
     ]);
   });
 
@@ -105,11 +106,7 @@ describe('ApiCreateGame', () => {
         moonStandardProjectVariant: false,
         moonStandardProjectVariant1: false,
         altVenusBoard: false,
-        escapeVelocityMode: false,
-        escapeVelocityThreshold: undefined,
-        escapeVelocityBonusSeconds: undefined,
-        escapeVelocityPeriod: undefined,
-        escapeVelocityPenalty: undefined,
+        escapeVelocity: undefined,
         twoCorpsVariant: false,
         customCeos: [],
         startingCeos: 0,

@@ -67,7 +67,7 @@ describe('CollegiumCopernicus', () => {
 
 
   it('is available through standard trade action', () => {
-    player.corporations.push(card);
+    player.playedCards.push(card);
     const luna = new Luna();
     player.game.colonies = [luna];
 
@@ -108,11 +108,11 @@ describe('CollegiumCopernicus', () => {
   });
 
   it('onCardPlayed', () => {
-    player.corporations.push(card);
+    player.playedCards.push(card);
     const lunarObservationPost = new LunarObservationPost();
     player.playedCards.push(lunarObservationPost);
 
-    card.onCardPlayedForCorps(player, fakeCard({tags: [Tag.SCIENCE]}));
+    card.onCardPlayed(player, fakeCard({tags: [Tag.SCIENCE]}));
     runAllActions(game);
     const selectCard = cast(player.getWaitingFor(), SelectCard);
 

@@ -21,18 +21,18 @@ export enum SpaceBonus {
     SCIENCE, // 11
     ENERGY_PRODUCTION, // 12
 
-    // Vastitas Borealis-specific (and Terra Cimmeria)
+    // Vastitas Borealis-specific
     TEMPERATURE, // 13
 
     // Amazonis-specific
     _RESTRICTED, // 14
     ASTEROID, // 15 // Used by Deimos Down Ares
 
-    // Vastitas Borealis Novus-specific
+    // Vastitas Borealis Nova-specific
     DELEGATE, // 16
-    // Terra Cimmeria Novus-specific
+    // Terra Cimmeria Nova-specific
     COLONY, // 17
-
+    TEMPERATURE_4MC, // 18, Vastitas Borealis Nova-specific, costs 4MC not 3
 }
 
 const TO_STRING_MAP: Record<SpaceBonus, string> = {
@@ -54,6 +54,7 @@ const TO_STRING_MAP: Record<SpaceBonus, string> = {
   [SpaceBonus.ASTEROID]: 'Asteroid',
   [SpaceBonus.DELEGATE]: 'Delegate',
   [SpaceBonus.COLONY]: 'Colony',
+  [SpaceBonus.TEMPERATURE_4MC]: 'Temperature',
 };
 
 export namespace SpaceBonus {

@@ -32,7 +32,7 @@ describe('ArboristCollective', () => {
   });
 
   it('action', () => {
-    player.corporations.push(card);
+    player.playedCards.push(card);
 
     card.resourceCount = 3;
 
@@ -44,19 +44,19 @@ describe('ArboristCollective', () => {
   });
 
   it('onCardPlayed', () => {
-    player.corporations.push(card);
+    player.playedCards.push(card);
 
     expect(card.resourceCount).eq(0);
 
     // Card is too expensive
-    card.onCardPlayedForCorps(player, fakeCard({type: CardType.EVENT, cost: 15}));
+    card.onCardPlayed(player, fakeCard({type: CardType.EVENT, cost: 15}));
     expect(card.resourceCount).eq(0);
 
     // Card is not an event
-    card.onCardPlayedForCorps(player, fakeCard({type: CardType.ACTIVE, cost: 14}));
+    card.onCardPlayed(player, fakeCard({type: CardType.ACTIVE, cost: 14}));
     expect(card.resourceCount).eq(0);
 
-    card.onCardPlayedForCorps(player, fakeCard({type: CardType.EVENT, cost: 14}));
+    card.onCardPlayed(player, fakeCard({type: CardType.EVENT, cost: 14}));
     expect(card.resourceCount).eq(1);
   });
 });
